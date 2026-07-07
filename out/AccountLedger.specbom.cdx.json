@@ -1,0 +1,15 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "components": [],
+  "metadata": {
+    "tools": [],
+    "component": {
+      "type": "application",
+      "name": "AccountLedger",
+      "version": "0.2.0",
+      "properties": []
+    }
+  },
+  "annotations": []
+}
